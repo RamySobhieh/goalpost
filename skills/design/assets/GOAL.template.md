@@ -8,6 +8,7 @@
 - **Created:** YYYY-MM-DD
 - **Work location:** <absolute path of the repo/worktree + branch, or account/service. goalpost:run cds here first.>
 - **Project context:** <path to .goals/PROJECT.md, or "none">
+- **Architecture:** <ARCHITECTURE.md (mode: together | let me), or "none">
 - **Start a run with:** `cd <work location> && claude "/goalpost:run <this folder> [inputs]"`
 
 ## Goal
@@ -49,6 +50,7 @@
 | <push to feature branch> | auto | ✅ allowed under auto / rule added by user: `<rule>` |
 | <open PR> | approve | - |
 | <drop a table> | never | - |
+| <change the architecture (ARCHITECTURE.md), if any> | approve | - |
 
 ## Limits
 - **No progress:** stop after <N> cycles (one-off) or runs (recurring) without progress

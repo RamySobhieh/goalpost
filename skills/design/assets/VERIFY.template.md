@@ -23,6 +23,8 @@ Nothing else heavy may run while you verify. If a build or stack you didn't star
 3. Open <url>, screenshot it to .out/, compare to `verify/mockup.png`: layout, the listed elements, the states
 4. `python verify/read_metric.py` → number>
 
+<With an ARCHITECTURE.md: one step per seam, called at the boundary itself, plus the (script) rules, e.g. `! grep -rn 'from web' src/exporter/`.>
+
 ## Anti-gaming checks
 <For every count-based gate (tests, lint, type errors):
 - passed count ≥ baseline passed count, and skipped count ≤ baseline skipped count

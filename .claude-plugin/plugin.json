@@ -1,6 +1,6 @@
 {
   "name": "goalpost",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Goals as closed loops: design a goal (one-off or recurring), run it with role agents until an independent verifier passes. Work in progress; invoke explicitly.",
   "homepage": "https://github.com/RamySobhieh/goalpost",
   "repository": "https://github.com/RamySobhieh/goalpost",

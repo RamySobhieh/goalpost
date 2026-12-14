@@ -8,7 +8,7 @@ Something needs doing → a **goal** defines it → **runs** work until the goal
 
 | Part | Where |
 |---|---|
-| Design a goal (one-off or recurring; from a playbook when one fits) | `skills/design/` |
+| Design a goal (one-off or recurring; from a playbook when one fits; architect new features with you or alone) | `skills/design/` |
 | Run a goal (conductor + role agents) | `skills/run/` |
 | Roles: implementer, reviewer (read-only), verifier (fresh), shipper (never merges) | `agents/` |
 | Templates for kinds of work | `skills/design/references/playbooks/` (`code-bugfix` first) |
