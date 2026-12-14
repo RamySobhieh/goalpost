@@ -1,7 +1,14 @@
 {
   "name": "goalpost",
-  "owner": { "name": "Ramy Sobhieh" },
+  "description": "goalpost: goals as closed loops for Claude Code.",
+  "owner": {
+    "name": "Ramy Sobhieh"
+  },
   "plugins": [
-    { "name": "goalpost", "source": "./", "description": "Goals as closed loops: design a goal, run it with role agents until an independent verifier passes." }
+    {
+      "name": "goalpost",
+      "source": "./",
+      "description": "Goals as closed loops: design a goal, run it with role agents until an independent verifier passes."
+    }
   ]
 }

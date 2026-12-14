@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/goalpost-icon.svg" width="96" alt="goalpost icon"></p>
+
 # goalpost
 
 Goals as closed loops, packaged as a Claude Code plugin (the rebuild of goal-system).
@@ -38,3 +40,14 @@ Something needs doing → a **goal** defines it → **runs** work until the goal
 cd <repo> && claude "/goalpost:design <what you want>"
 cd <repo> && claude "/goalpost:run <goal folder> [inputs]"
 ```
+
+## Logo
+
+| File | What |
+|---|---|
+| `assets/goalpost-icon.svg` / `.png` | App icon: black tile, white `\|•\|` (posts and ball). Plugin logo. |
+| `assets/goalpost-icon-inverse.svg` / `.png` | Inverse: white tile, black mark, 8px border. |
+| `assets/goalpost-prompt.svg` / `.png` | `> goalpost` prompt lockup, IBM Plex Mono Bold. |
+| `assets/goalpost-animation.html` | 6 s logo loop: the dot becomes the `>` prompt, `goalpost` types, back to the icon. Open in a browser. |
+
+Style: IBM Plex Mono 400/700, ink `#111111` on white, square corners, thick borders, green `#00804a` only for PASS.
