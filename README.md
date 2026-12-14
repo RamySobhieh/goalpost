@@ -10,6 +10,8 @@ Something needs doing → a **goal** defines it → **runs** work until the goal
 |---|---|
 | Design a goal (one-off or recurring; from a playbook when one fits; architect new features with you or alone) | `skills/design/` |
 | Run a goal (conductor + role agents) | `skills/run/` |
+| Status of a goal: done, left, needs you (asks like "how's the run?" trigger it) | `skills/status/` |
+| Explain the last message in plain words, zero context assumed | `skills/explain/` |
 | Roles: implementer, reviewer (read-only), verifier (fresh), shipper (never merges) | `agents/` |
 | Templates for kinds of work | `skills/design/references/playbooks/` (`code-bugfix` first) |
 | Test repo with one planted bug | `fixtures/csv-export/` |
@@ -39,6 +41,8 @@ Something needs doing → a **goal** defines it → **runs** work until the goal
 ```
 cd <repo> && claude "/goalpost:design <what you want>"
 cd <repo> && claude "/goalpost:run <goal folder> [inputs]"
+/goalpost:status [goal]     # or just ask "how's the run?"
+/goalpost:explain [thing]  # plain words, no jargon
 ```
 
 ## Logo
