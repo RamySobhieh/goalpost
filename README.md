@@ -1,0 +1,40 @@
+# goalpost
+
+Goals as closed loops, packaged as a Claude Code plugin (the rebuild of goal-system).
+
+Something needs doing → a **goal** defines it → **runs** work until the goal is met.
+
+| Part | Where |
+|---|---|
+| Design a goal (one-off or recurring; from a playbook when one fits) | `skills/design/` |
+| Run a goal (conductor + role agents) | `skills/run/` |
+| Roles: implementer, reviewer (read-only), verifier (fresh), shipper (never merges) | `agents/` |
+| Templates for kinds of work | `skills/design/references/playbooks/` (`code-bugfix` first) |
+| Test repo with one planted bug | `fixtures/csv-export/` |
+
+## What changed from v1
+
+- Goal kinds: **one-off** and **recurring** (designed once, run per call with inputs, improves itself via `LEARNINGS.md`; contract changes go to `proposals/`).
+- **Playbooks** give a fast design path; a bug fix needs one approval.
+- **Tool discovery** before any question: have it / can set it up / need you.
+- **Project context** per repo (`.goals/PROJECT.md`): role bindings to the repo's own skills, local checks, team rules. Nothing is tied to one company's skills.
+- **Review before verify**, checks first; **issues become checks**.
+- Fixes from the audit of real v1 runs: `auto` gates tested under the run's permission mode, verifier run twice with no skips and pinned by `MANIFEST.sha256`, Done reachable by the agent alone, strict STATE.md, PR shepherding moved to a separate recurring ship goal.
+- Triggers deferred: anything that runs `goalpost:run` on a folder is a trigger.
+
+## Install
+
+- **claude.ai:** Customize → Plugins → Add → Add marketplace → `RamySobhieh/goalpost`
+- **Claude Code CLI:**
+  ```
+  claude plugin marketplace add RamySobhieh/goalpost
+  claude plugin install goalpost@goalpost
+  ```
+- **Try without installing:** `claude --plugin-dir <path to this repo>`
+
+## Use
+
+```
+cd <repo> && claude "/goalpost:design <what you want>"
+cd <repo> && claude "/goalpost:run <goal folder> [inputs]"
+```

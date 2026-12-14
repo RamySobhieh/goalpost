@@ -1,0 +1,5 @@
+{
+  "name": "goalpost",
+  "version": "0.1.0",
+  "description": "Goals as closed loops: design a goal (one-off or recurring), run it with role agents until an independent verifier passes. Work in progress; invoke explicitly."
+}
