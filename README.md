@@ -8,7 +8,7 @@ Something needs doing → a **goal** defines it → **runs** work until the goal
 
 | Part | Where |
 |---|---|
-| Design a goal (one-off or recurring; from a playbook when one fits; architect new features with you or alone) | `skills/design/` |
+| Design a goal (one-off or recurring; from a playbook when one fits; grill the scope of new features, then architect them with you or alone) | `skills/design/` |
 | Run a goal (conductor + role agents) | `skills/run/` |
 | Status of a goal: done, left, needs you (asks like "how's the run?" trigger it) | `skills/status/` |
 | Explain the last message in plain words, zero context assumed | `skills/explain/` |

@@ -1,6 +1,6 @@
 # ARCHITECTURE: <goal title>
 
-<!-- Written in goalpost:design Phase 2 (mode: together | let me). Part of the contract: goalpost:run never edits it,
+<!-- Written in goalpost:design Phase 3 (mode: together | let me). Part of the contract: goalpost:run never edits it,
      and it is pinned in verify/MANIFEST.sha256. A change goes to the user as a proposal (gate: approve).
      System level only: components, boundaries, state, data flow. Internals of each component are the run's call. -->
 

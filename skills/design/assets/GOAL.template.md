@@ -62,6 +62,7 @@
 <Each with its gate: "open PR to dev (approve)", "start a ship goal for the PR (auto)", "tear down stacks". "none" if none.>
 
 ## Out of scope
+<From the scope grill (new features). Out: never part of this goal. Later: "follow-up, don't build". "none" if none.>
 - ...
 
 ## Leftovers from design
